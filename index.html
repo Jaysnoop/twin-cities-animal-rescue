@@ -89,7 +89,37 @@
           </div>
         </article>
       </div>
-    </section>
+    </section><section id="programs-section">
+  <h2>Find a Way to Help</h2>
+  <p id="saved-count">Saved Interests: 0</p>
+  <div class="filter-buttons">
+    <button type="button" class="filter-btn" data-category="All">All</button>
+    <button type="button" class="filter-btn" data-category="Adopt">Adopt</button>
+    <button type="button" class="filter-btn" data-category="Foster">Foster</button>
+    <button type="button" class="filter-btn" data-category="Volunteer">Volunteer</button>
+  </div>
+  <div id="program-list"></div>
+</section>
+
+<section id="contact-section">
+  <h2>Contact Us</h2>
+  <form id="contact-form" novalidate>
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" />
+    <span id="name-error" class="error-msg"></span>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" />
+    <span id="email-error" class="error-msg"></span>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="4"></textarea>
+    <span id="message-error" class="error-msg"></span>
+
+    <button type="submit">Send Message</button>
+    <p id="form-status"></p>
+  </form>
+</section>
   </main>
 
   <footer class="site-footer">
@@ -97,6 +127,6 @@
       <p>&copy; Twin Cities Animal Rescue. All rights reserved.</p>
       <p>Serving the Twin Cities community.</p>
     </div>
-  </footer>
+  </footer><script src="script.js" defer></script>
 </body>
 </html>
